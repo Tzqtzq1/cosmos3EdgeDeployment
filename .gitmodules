@@ -1,0 +1,3 @@
+[submodule "TensorRT-Edge-LLM"]
+	path = TensorRT-Edge-LLM
+	url = https://github.com/NVIDIA/TensorRT-Edge-LLM.git
